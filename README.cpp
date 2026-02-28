@@ -27,7 +27,7 @@ public:
 int main() {
     int h, m, s, t;
     cin >> h >> m >> s >> t;
-    Timer c(h, m, s);
+    Timer c(h, m, s); // Работа таймера
     Clock anticheat(h, m, s); //Проверка, что описаны оба класса
     for (int i = 0; i < t; i++) {
         c.tic();
